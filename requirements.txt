@@ -1,0 +1,10 @@
+# Core: LOCATE is built on OceanParcels. This demo targets Parcels v3.
+parcels>=3.1,<4
+numpy>=1.24
+pandas>=2.0
+xarray>=2023.1
+zarr>=2.14
+matplotlib>=3.7
+
+# Only needed by run_cmems.py (real Copernicus Marine forcing)
+# copernicusmarine>=1.3
